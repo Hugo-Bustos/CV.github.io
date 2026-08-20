@@ -3,139 +3,302 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hugo Bustos | Analista en Ciberseguridad Jr.</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- Librería Chart.js  -->
+    <title>Hugo Alexis Bustos Fuentes | Portfolio & CV Ciberseguridad</title>
+    <!-- Chart.js para el gráfico tipo Radar -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Capa oscura de fondo -->
     <div class="overlay"></div>
 
-    <main class="container">
-        <!-- PERFIL PRINCIPAL -->
-        <header class="terminal-card">
-            <div class="status-bar">
-                <span class="status-dot"></span> SISTEMA ACTIVO // NODO: VALPARAÍSO, CL
-            </div>
-            <h1>HUGO BUSTOS FUENTES</h1>
-            <h2>Analista en Ciberseguridad Jr., Soporte TI & Capacitador Digital</h2>
-            <p class="tagline">SOC Jr. / Help Desk N1 / Redes / Cloud / ISO 27001 ISMS</p>
-            
-            <div class="contact-links">
-                <a href="mailto:hugo.bustos.fuentes@gmail.com" class="btn">📧 Email Directo</a>
-                <a href="https://linkedin.com/in/hugo-bustos-fuentes" target="_blank" class="btn">💼 LinkedIn</a>
-                <a href="https://github.com/Hugo-Bustos" target="_blank" class="btn">🐙 GitHub</a>
-            </div>
-        </header>
+    <!-- Barra de navegación superior -->
+    <nav class="navbar">
+        <div class="nav-logo">HUGO_BUSTOS://SEC_OPS</div>
+        <ul class="nav-links">
+            <li><a href="#perfil">/Perfil</a></li>
+            <li><a href="#habilidades">/Habilidades</a></li>
+            <li><a href="#proyectos">/Proyectos_Labs</a></li>
+            <li><a href="#experiencia">/Experiencia</a></li>
+            <li><a href="#formacion">/Formacion_Certs</a></li>
+            <li><a href="#contacto">/Contacto</a></li>
+        </ul>
+    </nav>
 
-        <!-- SECCIÓN: SOBRE MÍ -->
-        <section id="sobre-mi" class="terminal-card">
-            <h3>// EXPEDIENTE PROFESIONAL</h3>
-            <p>¡Hola! soy un profesional con amplia experiencia en gestión de proyectos y educación, además cuento con formación técnica activa en ciberseguridad, cloud y soporte TI :).</p>
-            <p>Certificado en <b>AWS Cloud Practitioner</b>, <b>ISO/IEC 27001 Foundation</b>, <b>TryHackMe SOC Level 1</b>, Cisco y más. Práctica hands-on en análisis de logs y detección de alertas mediante SIEM, aplicación de la Tríada CIA, framework MITRE ATT&CK e identificación de IOCs en entornos simulados.</p>
+    <!-- Contenedor Principal -->
+    <main class="container">
+
+        <!-- CABECERA Y PERFIL -->
+        <section id="perfil" class="terminal-card">
+            <div class="status-bar">
+                <span class="status-dot"></span> SYSTEM_STATUS: ONLINE | LOCAL: VALPARAÍSO, CHILE
+            </div>
+            <h1>HUGO ALEXIS BUSTOS FUENTES</h1>
+            <h2>Analista de Ciberseguridad & Infraestructura TI | SOC / Incident Response / GRC</h2>
+            
+            <p style="margin-top: 15px; line-height: 1.6;">
+                Analista de Ciberseguridad e Infraestructura TI con más de 9 años de experiencia comprobable en soporte técnico, gestión de accesos (IAM) y continuidad operativa para 500+ usuarios y clientes B2B. Especializado en análisis de logs, triaje de alertas mediante SIEM, aplicación de la Tríada CIA, framework MITRE ATT&CK e identificación de IOCs. Cuento con experiencia en Pentesting y pruebas de concepto en eventos como <strong>TryHackMe Hacker Holidays</strong>, además de contar con certificaciones en <strong>AWS Certified Cloud Essentials</strong> e <strong>ISO/IEC 27001:2022 ISMS Foundation</strong>.
+            </p>
+            <p style="line-height: 1.6;">
+                Combino sólidos fundamentos de redes, automatización en Python y gestión de incidentes con una amplia trayectoria liderando equipos y capacitando en concientización sobre seguridad digital (Security Awareness). Posicionado para integrarse a equipos de seguridad defensiva (SOC Jr., Analista de Incidentes, SecOps) o GRC.
+            </p>
+
+            <div style="margin-top: 20px;">
+                <a href="https://github.com/Hugo-Bustos" target="_blank" class="btn"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/hugo-bustos-fuentes" target="_blank" class="btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="mailto:hugo.bustos.fuentes@gmail.com" class="btn"><i class="fas fa-envelope"></i> Email</a>
+                <a href="#contacto" class="btn"><i class="fas fa-terminal"></i> Contactar</a>
+            </div>
         </section>
 
-        <!-- MATRIZ DE HABILIDADES-->
-        <section id="matriz-habilidades" class="terminal-card">
-            <h3>// MATRIZ TÁCTICA DE HABILIDADES</h3>
+        <!-- HABILIDADES & RADAR CHART -->
+        <section id="habilidades" class="terminal-card">
+            <h3>[01] // HABILIDADES_TECNICAS & COMPETENCIAS</h3>
+            
+            <!-- Radar Chart Container -->
             <div class="chart-container">
                 <canvas id="skillsRadar"></canvas>
             </div>
+
+            <div class="grid" style="margin-top: 25px;">
+                <div class="card-item">
+                    <h4 style="color: var(--cyan-neon);"><i class="fas fa-shield-halved"></i> Ciberseguridad Defensiva & SOC</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.5;">Monitoreo y triaje de alertas, análisis de logs en SIEM (Splunk/ELK), Tríada CIA, MITRE ATT&CK, identificación de IOCs/TTPs, respuesta a incidentes y gestión de identidades y accesos (IAM).</p>
+                </div>
+                <div class="card-item">
+                    <h4 style="color: var(--orange-hud);"><i class="fas fa-bug"></i> Seguridad Ofensiva & Pentest</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.5;">Evaluación de vulnerabilidades web e infraestructura simulada usando Burp Suite, GoBuster, Hydra, John the Ripper. Obtención de Reverse Shells y escalación de privilegios.</p>
+                </div>
+                <div class="card-item">
+                    <h4 style="color: var(--cyan-neon);"><i class="fas fa-robot"></i> Seguridad en IA & Emergentes</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.5;">Identificación de vulnerabilidades en LLMs y sistemas de IA (Prompt Injection, manipulación de contexto y sanitización de entradas).</p>
+                </div>
+                <div class="card-item">
+                    <h4 style="color: var(--orange-hud);"><i class="fas fa-file-contract"></i> Gobernanza & Normativa</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.5;">Fundamentos de ISO/IEC 27001:2022 (SGSI), gestión de riesgos y amenazas, alineación con normativas locales e higiene digital.</p>
+                </div>
+                <div class="card-item">
+                    <h4 style="color: var(--cyan-neon);"><i class="fas fa-network-wired"></i> Redes & Sistemas</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.5;">TCP/IP, DNS, DHCP, VLANs, Cisco Packet Tracer. Administración avanzada de Windows 10/11, Linux Ubuntu/Kali (Bash, permisos), macOS.</p>
+                </div>
+                <div class="card-item">
+                    <h4 style="color: var(--orange-hud);"><i class="fas fa-code"></i> Soporte, Nube & Scripting</h4>
+                    <p style="font-size: 0.88rem; line-height: 1.5;">Help Desk N1/N2, AWS (Certified Cloud Essentials), Python intermedio (automatización de datos CSV/JSON), Moodle, Git/GitHub, Agilidad (Scrum/Kanban).</p>
+                </div>
+            </div>
         </section>
 
-        <!-- SECCIÓN: EDUCACIÓN Y CERTIFICACIONES -->
-        <section id="educacion" class="terminal-card">
-            <h3>// EDUCACIÓN & CERTIFICACIONES</h3>
-            
-            <h4>Formación Académica</h4>
-            <div class="card-item">
+        <!-- PROYECTOS TÉCNICOS & LABS -->
+        <section id="proyectos" class="terminal-card">
+            <h3>[02] // PROYECTOS_TECNICOS_&_LABS</h3>
+
+            <div class="card-item" style="margin-bottom: 15px;">
                 <div class="item-header">
-                    <strong>Analista en Ciberseguridad</strong>
-                    <span class="date">Marzo 2026 - Presente</span>
+                    <h4>Explotación, Seguridad en IA y Hacking Ético | TryHackMe Hacker Holidays</h4>
+                    <span class="date">AGOSTO 2026</span>
                 </div>
-                <p>IACC - Instituto de Ciencias Aplicadas Online, Chile</p>
+                <ul style="padding-left: 20px; font-size: 0.9rem; line-height: 1.5;">
+                    <li>Completé exitosamente el 100% de los desafíos ofensivos del evento (obteniendo acceso root/administrador en todas las máquinas simuladas).</li>
+                    <li>Ejecuté técnicas avanzadas de explotación web e infraestructura para la obtención de <strong>Reverse Shells</strong>, escalación de privilegios y análisis de vectores de ataque en entornos Linux/Windows.</li>
+                    <li>Demostré capacidades en seguridad de Inteligencia Artificial identificando y vulnerando modelos mediante técnicas de <strong>Prompt Injection</strong> para evasión de controles de seguridad.</li>
+                </ul>
             </div>
 
-            <h4 style="margin-top: 25px;">Certificaciones Oficiales</h4>
-            <ul class="cert-list">
-                <li><strong>AWS Certified Cloud Essentials</strong> | Amazon Web Services</li>
-                <li><strong>SOC Level 1 Learning Path</strong> | TryHackMe</li>
-                <li><strong>Cybersecurity 101</strong> | TryHackMe</li>
-                <li><strong>Pre Security Learning Path</strong> | TryHackMe</li>
-                <li><strong>Linux Unhatched</strong> | Cisco Networking Academy</li>
-                <li><strong>IT Support Essentials</strong> | Cisco Networking Academy</li>
-                <li><strong>Operating Systems Support</strong> | Cisco Networking Academy</li>
-                <li><strong>Gestión de Proyectos y Metodologías Ágiles</strong> | Santander Academy</li>
-            
-               
-            </ul>
-        </section>
+            <div class="card-item" style="margin-bottom: 15px;">
+                <div class="item-header">
+                    <h4>Análisis de Logs y Detección de Incidentes en SIEM | TryHackMe Labs</h4>
+                    <span class="date">2026</span>
+                </div>
+                <ul style="padding-left: 20px; font-size: 0.9rem; line-height: 1.5;">
+                    <li>Identifiqué patrones de amenazas (ataques de fuerza bruta, escaneos de red y ejecuciones maliciosas) y generé alertas accionables mediante el análisis de logs en entornos simulados de SOC.</li>
+                    <li>Apliqué el framework MITRE ATT&CK para mapear TTPs de atacantes e identificar IOCs clave para la contención de incidentes.</li>
+                </ul>
+            </div>
 
-        <!-- SECCIÓN: PROYECTOS TÉCNICOS -->
-        <section id="proyectos" class="terminal-card">
-            <h3>// PROYECTOS TÉCNICOS</h3>
+            <div class="card-item" style="margin-bottom: 15px;">
+                <div class="item-header">
+                    <h4>Evaluación de Vulnerabilidades y Pruebas Ofensivas | Labs Prácticos</h4>
+                    <span class="date">2026</span>
+                </div>
+                <ul style="padding-left: 20px; font-size: 0.9rem; line-height: 1.5;">
+                    <li>Ejecuté simulaciones de ataques en entornos de laboratorio controlados utilizando Burp Suite para la interceptación y análisis de peticiones HTTP/HTTPS y GoBuster para la enumeración de directorios web.</li>
+                    <li>Realicé auditorías de seguridad en credenciales mediante pruebas de fuerza bruta y craqueo de hashes utilizando Hydra y John the Ripper.</li>
+                </ul>
+            </div>
+
             <div class="grid">
                 <div class="card-item">
-                    <h4>Análisis de Amenazas y SIEM</h4>
-                    <p>Análisis práctico de logs y detección de alertas en entornos simulados (SOC) en TryHackMe Labs; aplicación del framework MITRE ATT&CK e identificación de IOCs.</p>
+                    <div class="item-header">
+                        <h4>Diseño y Segmentación de Redes Seguras</h4>
+                        <span class="date">2026</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-top: 5px;">Diseñé y configuré topologías LAN/WAN simuladas en Cisco Packet Tracer con enrutamiento estático, DHCP y segmentación VLAN.</p>
                 </div>
                 <div class="card-item">
-                    <h4>Simulación de Redes</h4>
-                    <p>Diseño de topologías LAN/WAN, configuración de routers/switches, VLANs y DHCP en Cisco Packet Tracer con foco en resolución de conectividad.</p>
-                </div>
-                <div class="card-item">
-                    <h4>Automatización con Python</h4>
-                    <p>Desarrollo de scripts para procesamiento de archivos (CSV/JSON) y automatización de tareas administrativas orientadas a soporte TI.</p>
+                    <div class="item-header">
+                        <h4>Automatización de Procesos con Python</h4>
+                        <span class="date">2026</span>
+                    </div>
+                    <p style="font-size: 0.85rem; margin-top: 5px;">Desarrollé scripts en Python para la automatización del procesamiento y parseo de archivos CSV/JSON, optimizando tareas repetitivas.</p>
                 </div>
             </div>
         </section>
+
+        <!-- EXPERIENCIA LABORAL -->
+        <section id="experiencia" class="terminal-card">
+            <h3>[03] // EXPERIENCIA_LABORAL_RELEVANTE</h3>
+
+            <div class="card-item" style="margin-bottom: 15px;">
+                <div class="item-header">
+                    <h4>Coordinador de Soporte TI e Infraestructura Digital</h4>
+                    <span class="date">2020 – 2025</span>
+                </div>
+                <p style="color: var(--cyan-neon); font-size: 0.85rem; margin-top: -2px;">Instituciones Educativas | Valparaíso, Chile</p>
+                <ul style="padding-left: 20px; font-size: 0.9rem; line-height: 1.5;">
+                    <li>Mantuve la continuidad operativa de 40+ docentes y 500+ usuarios finales, diagnosticando y resolviendo incidencias de LMS, Google Workspace, conectividad de red y seguridad de acceso.</li>
+                    <li>Aseguré la operatividad de 200+ usuarios activos diarios en modalidad remota/híbrida, gestionando aulas virtuales y aplicando políticas de control de acceso (IAM).</li>
+                    <li>Reduje en ~30% la reincidencia de tickets mediante la documentación técnica estructurada y la creación de una base de conocimiento interna.</li>
+                    <li>Lideré iniciativas de concientización en seguridad digital (Security Awareness) para 20+ colaboradores, mejorando la detección de phishing e higiene digital.</li>
+                </ul>
+            </div>
+
+            <div class="card-item" style="margin-bottom: 15px;">
+                <div class="item-header">
+                    <h4>Soporte Técnico Nivel 1 & Consultoría TI</h4>
+                    <span class="date">2021 – 2022</span>
+                </div>
+                <p style="color: var(--cyan-neon); font-size: 0.85rem; margin-top: -2px;">Echiledigital (Modelo B2B) | Chile</p>
+                <ul style="padding-left: 20px; font-size: 0.9rem; line-height: 1.5;">
+                    <li>Ofrecí soporte N1 a una cartera de 5-10 clientes corporativos e institucionales al mes, atendiendo 30+ usuarios directos mensuales en resolución de fallas de hardware, software y redes.</li>
+                    <li>Participé en reuniones técnicas B2B junto al equipo comercial, entregando validación técnica y respuesta a requerimientos de clientes institucionales.</li>
+                </ul>
+            </div>
+
+            <div class="grid">
+                <div class="card-item">
+                    <div class="item-header">
+                        <h4>Facilitador de Capacitación Digital</h4>
+                        <span class="date">2021</span>
+                    </div>
+                    <p style="color: var(--cyan-neon); font-size: 0.85rem;">GatoProfeEduca | Remoto</p>
+                    <p style="font-size: 0.85rem;">Capacité a 90+ profesionales en herramientas digitales y elaboré guías técnicas de troubleshooting inicial.</p>
+                </div>
+                <div class="card-item">
+                    <div class="item-header">
+                        <h4>Liderazgo Operativo & Gestión</h4>
+                        <span class="date">2016 – 2025</span>
+                    </div>
+                    <p style="color: var(--cyan-neon); font-size: 0.85rem;">Colegio Los Olmos / Colibrí Corp.</p>
+                    <p style="font-size: 0.85rem;">Coordiné equipos de 5+ personas bajo metodologías de proyectos, gestionando infraestructura tecnológica asíncrona.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMACIÓN Y CERTIFICACIONES -->
+        <section id="formacion" class="terminal-card">
+            <h3>[04] // FORMACION_ACADEMICA_&_CERTIFICACIONES</h3>
+
+            <div class="grid" style="margin-bottom: 20px;">
+                <div class="card-item">
+                    <h4 style="color: var(--cyan-neon);">Analista en Ciberseguridad (TNS)</h4>
+                    <p style="font-size: 0.85rem; margin: 2px 0;">IACC - Instituto Profesional Online | Chile</p>
+                    <span class="date">Marzo 2025 – Presente (En curso)</span>
+                </div>
+                <div class="card-item">
+                    <h4 style="color: var(--cyan-neon);">Licenciatura en Educación (mención Historia)</h4>
+                    <p style="font-size: 0.85rem; margin: 2px 0;">Universidad de Valparaíso | Valparaíso, Chile</p>
+                    <span class="date">2015 – 2019</span>
+                </div>
+            </div>
+
+            <h4 style="color: var(--orange-hud); margin-bottom: 10px;"><i class="fas fa-certificate"></i> Certificaciones & Trayectorias Destacadas:</h4>
+            <ul class="cert-list" style="font-size: 0.9rem;">
+                <li><strong>Hacker Holidays (Byte Lotus 100% Completion)</strong> – TryHackMe (2026)</li>
+                <li><strong>AWS Certified Cloud Essentials</strong> – Amazon Web Services (2026)</li>
+                <li><strong>ISO/IEC 27001:2022 ISMS Foundation</strong> – Information Security Management System (2026)</li>
+                <li><strong>SOC Level 1 Learning Path & Cybersecurity 101</strong> – TryHackMe (2026)</li>
+                <li><strong>IT Support Essentials, OS Support & Linux</strong> – Cisco Networking Academy (2026)</li>
+                <li><strong>Gestión de Proyectos y Metodologías Ágiles</strong> – Santander Academy (2026)</li>
+            </ul>
+
+            <div style="margin-top: 15px; background: rgba(0,240,255,0.05); padding: 12px; border-radius: 5px; border-left: 3px solid var(--cyan-neon);">
+                <p style="margin: 0; font-size: 0.85rem;"><strong><i class="fas fa-spinner fa-spin"></i> En Preparación (2026-2027):</strong> CompTIA Security+ | Blue Team Level 1 (BTL1)</p>
+            </div>
+        </section>
+
+        <!-- CONTACTO & FOOTER -->
+        <section id="contacto" class="terminal-card">
+            <h3>[05] // CONEXION_&_CONTACTO</h3>
+            <p style="font-size: 0.9rem;">¿Interesado en mi perfil o en colaborar en proyectos de Ciberseguridad/SecOps?</p>
+            <ul style="list-style: none; padding: 0; font-size: 0.95rem; line-height: 2;">
+                <li><i class="fas fa-map-marker-alt" style="color: var(--cyan-neon); width: 25px;"></i> <strong>Ubicación:</strong> Valparaíso, Chile (Disponible para trabajo Presencial, Híbrido o Remoto)</li>
+                <li><i class="fas fa-envelope" style="color: var(--cyan-neon); width: 25px;"></i> <strong>Email:</strong> <a href="mailto:hugo.bustos.fuentes@gmail.com" style="color: var(--text-color);">hugo.bustos.fuentes@gmail.com</a></li>
+                <li><i class="fas fa-phone" style="color: var(--cyan-neon); width: 25px;"></i> <strong>Teléfono:</strong> +56 9 8396 4868</li>
+                <li><i class="fab fa-linkedin" style="color: var(--cyan-neon); width: 25px;"></i> <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/hugo-bustos-fuentes" target="_blank" style="color: var(--cyan-neon);">linkedin.com/in/hugo-bustos-fuentes</a></li>
+                <li><i class="fab fa-github" style="color: var(--cyan-neon); width: 25px;"></i> <strong>GitHub:</strong> <a href="https://github.com/Hugo-Bustos" target="_blank" style="color: var(--cyan-neon);">github.com/Hugo-Bustos</a></li>
+            </ul>
+            <div style="text-align: center; margin-top: 30px; font-size: 0.8rem; color: rgba(209, 232, 255, 0.5); font-family: monospace;">
+                HUGO BUSTOS FUENTES © 2026 | BUILT FOR GITHUB PAGES
+            </div>
+        </section>
+
     </main>
 
-    <!-- SCRIPT DEL GRÁFICO -->
+    <!-- SCRIPT PARA EL RADAR CHART DE SKILLS -->
     <script>
-        const ctx = document.getElementById('skillsRadar').getContext('2d');
-        
-        new Chart(ctx, {
-            type: 'radar',
-            data: {
-                labels: [
-                    'Security Analysis',
-                    'Digital Forensics',
-                    'Incident Response',
-                    'Security Operations',
-                    'Threat Hunting',
-                    'Detection Engineering'
-                ],
-                datasets: [{
-                    label: 'Nivel de Especialización',
-                    data: [85, 70, 75, 90, 65, 80], // Ajusta tus valores de 0 a 100
-                    backgroundColor: 'rgba(0, 240, 255, 0.25)',
-                    borderColor: '#00f0ff',
-                    borderWidth: 2,
-                    pointBackgroundColor: '#ff6b00',
-                    pointBorderColor: '#fff',
-                    pointHoverBackgroundColor: '#fff',
-                    pointHoverBorderColor: '#00f0ff'
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                scales: {
-                    r: {
-                        angleLines: { color: 'rgba(0, 240, 255, 0.2)' },
-                        grid: { color: 'rgba(0, 240, 255, 0.15)' },
-                        pointLabels: {
-                            color: '#d1e8ff',
-                            font: { size: 12, family: 'Segoe UI, monospace' }
-                        },
-                        ticks: { display: false, beginAtZero: true, max: 100 }
-                    }
+        document.addEventListener("DOMContentLoaded", function() {
+            const ctx = document.getElementById('skillsRadar').getContext('2d');
+            
+            new Chart(ctx, {
+                type: 'radar',
+                data: {
+                    labels: [
+                        'SOC & Monitoring', 
+                        'Pentesting & Labs', 
+                        'Seguridad en IA', 
+                        'Gobernanza / ISO 27001', 
+                        'Redes & Sistemas', 
+                        'Soporte & Cloud'
+                    ],
+                    datasets: [{
+                        label: 'Nivel de Competencia (%)',
+                        data: [85, 80, 75, 80, 85, 90],
+                        backgroundColor: 'rgba(0, 240, 255, 0.2)',
+                        borderColor: '#00f0ff',
+                        pointBackgroundColor: '#ff6b00',
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: '#00f0ff'
+                    }]
                 },
-                plugins: {
-                    legend: { display: false }
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        r: {
+                            angleLines: { color: 'rgba(0, 240, 255, 0.2)' },
+                            grid: { color: 'rgba(0, 240, 255, 0.2)' },
+                            pointLabels: {
+                                color: '#d1e8ff',
+                                font: { size: 11, family: 'monospace' }
+                            },
+                            ticks: {
+                                display: false,
+                                beginAtZero: true,
+                                max: 100
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            labels: { color: '#00f0ff', font: { family: 'monospace' } }
+                        }
+                    }
                 }
-            }
+            });
         });
     </script>
 </body>
